@@ -50,9 +50,11 @@ OZ = {
     # CSV columns: 0 draw#, 3-9 main, 10-12 supp, then 4 cols per division from 13
     "csv": "australia_oz_lotto_tuesday_results_1994_to_2026_full.csv",
     "div_start": 13, "divisions": [
-        "7 winning numbers", "6 winning + supplementary", "6 winning numbers",
-        "5 winning + supplementary", "5 winning numbers", "4 winning numbers",
-        "3 winning + supplementary"],
+        "7 winning numbers", "6 winning numbers + 1 supplementary", "6 winning numbers",
+        "5 winning numbers + 1 supplementary", "5 winning numbers", "4 winning numbers",
+        "3 winning numbers + 1 supplementary"],
+    # official odds per division, 1 standard game (thelott.com)
+    "div_odds": ["62,891,499", "2,994,834", "242,825", "26,271", "4,497", "182", "71"],
 }
 PB = {
     "key": "powerball", "name": "Powerball", "slug": "powerball", "day": "Thursday",
@@ -63,9 +65,12 @@ PB = {
     # CSV columns: 0 draw#, 3-9 main, 10 powerball, then 4 cols per division from 11
     "csv": "australia_powerball_results_1996_to_2026_full.csv",
     "div_start": 11, "divisions": [
-        "7 winning + Powerball", "7 winning numbers", "6 winning + Powerball",
-        "6 winning numbers", "5 winning + Powerball", "4 winning + Powerball",
-        "5 winning numbers", "3 winning + Powerball", "2 winning + Powerball"],
+        "7 winning numbers + Powerball", "7 winning numbers", "6 winning numbers + Powerball",
+        "6 winning numbers", "5 winning numbers + Powerball", "4 winning numbers + Powerball",
+        "5 winning numbers", "3 winning numbers + Powerball", "2 winning numbers + Powerball"],
+    # official odds per division, 1 standard game (thelott.com)
+    "div_odds": ["134,490,400", "7,078,443", "686,176", "36,115", "16,943",
+                 "1,173", "892", "188", "66"],
 }
 
 e = html.escape
@@ -490,8 +495,9 @@ def dividends_table(g, divs):
             prize = "No winner"
         else:
             prize = money(amt) if amt is not None else "–"
-        rows.append((f"Division {k + 1}", e(g["divisions"][k]), f"{w:,}", prize))
-    return table(["Division", "To win", "Winners", "Prize per winner"], rows)
+        rows.append((f"Division {k + 1}", e(g["divisions"][k]), f"1 in {g['div_odds'][k]}",
+                     f"{w:,}", prize))
+    return table(["Division", "To win", "Odds", "Winners", "Prize per winner"], rows)
 
 
 def results_hub(st, g, prizes):
