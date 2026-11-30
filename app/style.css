@@ -277,4 +277,8 @@ td.num { font-variant-numeric: tabular-nums; }
 .lp-links { padding-left: 18px; color: var(--muted); font-size: 13.5px; line-height: 1.8; }
 .lp-links a { color: var(--accent); }
 .lp .seo-content h3 { font-size: 15px; margin: 10px 0 4px; }
+.lp-crumbs { font-size: 12.5px; color: var(--muted); margin: 0 0 4px; }
+.lp-crumbs a { color: var(--accent); text-decoration: none; }
+.lp-pn { margin-top: 14px; font-size: 13.5px; line-height: 1.9; }
+.lp-pn a { color: var(--accent); }
 @media (max-width: 600px) { .lp-nav { padding: 10px 16px; } .lp h1 { font-size: 22px; } }
