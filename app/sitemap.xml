@@ -2,47 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.ozlottostats.app/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://www.ozlottostats.app/oz-lotto-results</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.ozlottostats.app/powerball-results</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.ozlottostats.app/oz-lotto-number-generator</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.ozlottostats.app/powerball-number-generator</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.ozlottostats.app/oz-lotto-hot-cold-numbers</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.ozlottostats.app/powerball-hot-cold-numbers</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.ozlottostats.app/oz-lotto-statistics</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.ozlottostats.app/powerball-statistics</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -1236,8 +1236,13 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.ozlottostats.app/powerball/results/1594</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.ozlottostats.app/powerball/results/1593</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
